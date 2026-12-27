@@ -1,18 +1,209 @@
-# 💫 About Me:
-<br>Computer Science graduate building practical, real-world tech solutions with a focus on clean UI/UX, scalable MERN applications, and smart AI integrations. Turns ideas into structured, working systems from concept to product while prioritizing simplicity, clarity, and results that actually work.<br>
+<!-- ===================== HEADER ===================== -->
+<div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=190&section=header&text=Mohamed%20Ashrif%20Rihan&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Front-end%20Developer%20%E2%80%A2%20UI%2FUX%20Designer&descSize=16&descAlignY=58" alt="Header" />
 
-## 🌐 Socials:
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/ashrif_rihan) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ashrif_rihan) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/ashrif_rihan) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@ashrif_rihan) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/RazakRihan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohammedashrifrihan@gmail.com) 
+<a href="https://ashrifrihan.me">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=800&color=3FB950&center=true&vCenter=true&width=560&lines=I+design+it.+I+build+it.+I+ship+it.;Web+apps+%E2%80%A2+Mobile+apps+%E2%80%A2+AI+tools;Clean+UI%2C+real+products%2C+real+results." alt="Typing intro" />
+</a>
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ashrifrihan&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ashrifrihan&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ashrifrihan&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br/>
 
----
-[![](https://visitcount.itsvg.in/api?id=ashrifrihan&icon=3&color=2)](https://visitcount.itsvg.in)
+<!-- Social icons -->
+<a href="https://ashrifrihan.me" title="Portfolio"><img src="https://cdn.simpleicons.org/googlechrome/3fb950" width="30" height="30" alt="Portfolio" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://behance.net/ashrif_rihan" title="Behance"><img src="https://cdn.simpleicons.org/behance/1769ff" width="30" height="30" alt="Behance" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://instagram.com/ashrif_rihan" title="Instagram"><img src="https://cdn.simpleicons.org/instagram/e4405f" width="30" height="30" alt="Instagram" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://pinterest.com/ashrif_rihan" title="Pinterest"><img src="https://cdn.simpleicons.org/pinterest/e60023" width="30" height="30" alt="Pinterest" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://tiktok.com/@ashrif_rihan" title="TikTok"><img src="https://cdn.simpleicons.org/tiktok/ffffff" width="30" height="30" alt="TikTok" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://x.com/RazakRihan" title="X"><img src="https://cdn.simpleicons.org/x/ffffff" width="30" height="30" alt="X" /></a>&nbsp;&nbsp;&nbsp;
+<a href="mailto:mohammedashrifrihan@gmail.com" title="Email"><img src="https://cdn.simpleicons.org/gmail/ea4335" width="30" height="30" alt="Email" /></a>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<br/><br/>
+
+<img src="https://img.shields.io/badge/📍_Kalmunai,_Sri_Lanka-161b22?style=flat-square" alt="Location" />
+<img src="https://img.shields.io/badge/✅_Open_to_work-238636?style=flat-square" alt="Open to work" />
+<img src="https://img.shields.io/badge/🌐_ashrifrihan.me-161b22?style=flat-square" alt="Website" />
+
+</div>
+
+<br/>
+
+<!-- ===================== ABOUT ===================== -->
+## 👋 About Me
+
+I'm a **Computer Science graduate and Software Engineer** who designs and builds complete products, from the first Figma sketch to a live, deployed app.
+
+I care about three things: **interfaces people enjoy using**, **code that scales**, and **features that solve real problems**. I've shipped websites for local businesses, an offline-first POS app, and AI-powered tools, and I build products under **Nexzoa**.
+
+<table>
+<tr>
+<td width="25%" align="center" valign="top">
+<img src="https://cdn.simpleicons.org/react/61dafb" width="38" /><br/><br/>
+<b>Web Apps</b><br/>
+<sub>Next.js, React, MERN, fast and responsive</sub>
+</td>
+<td width="25%" align="center" valign="top">
+<img src="https://cdn.simpleicons.org/expo/ffffff" width="38" /><br/><br/>
+<b>Mobile Apps</b><br/>
+<sub>React Native, Expo, Android, offline-first</sub>
+</td>
+<td width="25%" align="center" valign="top">
+<img src="https://cdn.simpleicons.org/python/3776ab" width="38" /><br/><br/>
+<b>AI & Automation</b><br/>
+<sub>OCR, AI integrations, smart tools</sub>
+</td>
+<td width="25%" align="center" valign="top">
+<img src="https://cdn.simpleicons.org/figma/f24e1e" width="38" /><br/><br/>
+<b>UI/UX Design</b><br/>
+<sub>Figma, Adobe, clean interfaces</sub>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- ===================== PROJECTS ===================== -->
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧾 QuickBill
+Offline-first **POS & billing app** for phones and tablets. Barcode scanning, local SQLite storage, PDF receipts, sales analytics and role-based login.
+
+![React Native](https://img.shields.io/badge/React_Native-20232a?style=flat-square&logo=react&logoColor=61dafb) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003b57?style=flat-square&logo=sqlite&logoColor=white)
+
+[**Code →**](https://github.com/ashrifrihan/QuickBill)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎵 FindMySong
+Find the **ISRC code of any song** or the UPC of any album in seconds, handy for picking the exact track in Instagram Music. Favorites, caching and daily limits built in.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white)
+
+[**Live →**](https://find-my-song.vercel.app) · [**Code →**](https://github.com/ashrifrihan/FindMySong)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🪪 NIC Document Verifier
+AI proof of concept that **detects Sri Lankan NIC cards**, classifies the card type and reads its details with OCR, with a human reviewer making the final call.
+
+![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white)
+
+[**Code →**](https://github.com/ashrifrihan/Sri-Lankan-NIC-Document-Detection-OCR-Verifier-PoC-)
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 AI Pulse
+Native **Android app and home-screen widget** that tracks your AI coding tool usage. No ads, no tracking, no paid backend.
+
+![Java](https://img.shields.io/badge/Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white) ![Android](https://img.shields.io/badge/Android-3ddc84?style=flat-square&logo=android&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
+
+[**Code →**](https://github.com/ashrifrihan/AI-Pulse)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏋️ 3B Fitness Club Website
+Website for a real gym in Karaitivu, built to **turn visitors into walk-ins** and to run fast on budget phones over mobile data.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
+
+[**Live →**](https://3-b-karaitivu-fitness-club-ladies-g.vercel.app) · [**Code →**](https://github.com/ashrifrihan/3B-Karaitivu-fitness-club-Ladies-Gents)
+
+</td>
+<td width="50%" valign="top">
+
+### 🗜️ QuickCompress
+Full-stack **image compression web app**: upload, compress and download, with files cleaned up automatically.
+
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+[**Code →**](https://github.com/ashrifrihan/QuickCompress)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📸 Malcolm Lismore Photography
+Portfolio website for a fine art photographer, with **landscape, wildlife and wedding galleries**.
+
+![PHP](https://img.shields.io/badge/PHP-777bb4?style=flat-square&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=f7df1e) ![CSS](https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white)
+
+[**Live →**](https://malcolm-lismore.infinityfree.me) · [**Code →**](https://github.com/ashrifrihan/Malcolm-Lismore-website)
+
+</td>
+<td width="50%" valign="top">
+
+### ✨ Arnova
+One-page **premium tech startup website** with a modern design, smooth animations and SEO set up.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb)
+
+[**Live →**](https://arnova-omega.vercel.app) · [**Code →**](https://github.com/ashrifrihan/Arnova)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<sub>See all my work on <a href="https://ashrifrihan.me"><b>ashrifrihan.me</b></a> and <a href="https://behance.net/ashrif_rihan"><b>Behance</b></a></sub>
+</div>
+
+<br/>
+
+<!-- ===================== TECH STACK ===================== -->
+## 🛠️ Tech Stack
+
+<table>
+<tr><td><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=ts,js,py,java,cs,php,html,css" /></td></tr>
+<tr><td><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,jquery" /></td></tr>
+<tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,laravel,dotnet" /></td></tr>
+<tr><td><b>Database</b></td><td><img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite,firebase" /></td></tr>
+<tr><td><b>DevOps & Tools</b></td><td><img src="https://skillicons.dev/icons?i=git,github,docker,vercel,netlify" /></td></tr>
+<tr><td><b>Design</b></td><td><img src="https://skillicons.dev/icons?i=figma,xd,ps,ai,ae" /></td></tr>
+</table>
+
+<br/>
+
+<!-- ===================== STATS ===================== -->
+## 📈 GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ashrifrihan&show_icons=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashrifrihan&layout=compact&langs_count=6&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="Top languages" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ashrifrihan&bg_color=0d1117&color=c9d1d9&line=3fb950&point=ffffff&area=true&area_color=3fb950&title_color=ffffff&hide_border=false&border_color=30363d&radius=10&custom_title=Contributions" alt="Contribution graph" />
+
+</div>
+
+<br/>
+
+<!-- ===================== FOOTER ===================== -->
+<div align="center">
+
+### 🤝 Let's build something together
+
+Have a project, an idea or a job opening? I'd love to hear about it.
+
+<a href="mailto:mohammedashrifrihan@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-238636?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+<a href="https://ashrifrihan.me"><img src="https://img.shields.io/badge/View_Portfolio-161b22?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+
+<br/><br/>
+
+<img src="https://visitcount.itsvg.in/api?id=ashrifrihan&icon=3&color=2" alt="Profile views" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,100:0d1117&height=110&section=footer" alt="Footer" />
+
+</div>
