@@ -20,16 +20,14 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/📍_Kalmunai,_Sri_Lanka-161b22?style=flat-square" alt="Location" />
-<img src="https://img.shields.io/badge/✅_Open_to_work-238636?style=flat-square" alt="Open to work" />
-<img src="https://img.shields.io/badge/🌐_ashrifrihan.me-161b22?style=flat-square" alt="Website" />
+<img src="https://api.iconify.design/lucide/map-pin.svg?color=%233fb950" width="16" height="16" />&nbsp;Kalmunai, Sri Lanka&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://api.iconify.design/lucide/briefcase.svg?color=%233fb950" width="16" height="16" />&nbsp;Open to work&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://api.iconify.design/lucide/globe.svg?color=%233fb950" width="16" height="16" />&nbsp;<a href="https://ashrifrihan.me">ashrifrihan.me</a>
 
 </div>
 
 <br/>
 
 <!-- ===================== ABOUT ===================== -->
-## 👋 About Me
+## <img src="https://api.iconify.design/lucide/user.svg?color=%233fb950" width="22" height="22" /> About Me
 
 I'm a **Computer Science graduate and Software Engineer** who designs and builds complete products, from the first Figma sketch to a live, deployed app.
 
@@ -63,13 +61,13 @@ I care about three things: **interfaces people enjoy using**, **code that scales
 <br/>
 
 <!-- ===================== PROJECTS ===================== -->
-## 🚀 Featured Projects
+## <img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%233fb950" width="22" height="22" /> Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧾 QuickBill
+### <img src="https://api.iconify.design/lucide/receipt.svg?color=%233fb950" width="20" height="20" /> QuickBill
 Offline-first **POS & billing app** for phones and tablets. Barcode scanning, local SQLite storage, PDF receipts, sales analytics and role-based login.
 
 ![React Native](https://img.shields.io/badge/React_Native-20232a?style=flat-square&logo=react&logoColor=61dafb) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003b57?style=flat-square&logo=sqlite&logoColor=white)
@@ -79,7 +77,7 @@ Offline-first **POS & billing app** for phones and tablets. Barcode scanning, lo
 </td>
 <td width="50%" valign="top">
 
-### 🎵 FindMySong
+### <img src="https://api.iconify.design/lucide/music.svg?color=%233fb950" width="20" height="20" /> FindMySong
 Find the **ISRC code of any song** or the UPC of any album in seconds, handy for picking the exact track in Instagram Music. Favorites, caching and daily limits built in.
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white)
@@ -91,7 +89,7 @@ Find the **ISRC code of any song** or the UPC of any album in seconds, handy for
 <tr>
 <td width="50%" valign="top">
 
-### 🪪 NIC Document Verifier
+### <img src="https://api.iconify.design/lucide/id-card.svg?color=%233fb950" width="20" height="20" /> NIC Document Verifier
 AI proof of concept that **detects Sri Lankan NIC cards**, classifies the card type and reads its details with OCR, with a human reviewer making the final call.
 
 ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white)
@@ -101,7 +99,7 @@ AI proof of concept that **detects Sri Lankan NIC cards**, classifies the card t
 </td>
 <td width="50%" valign="top">
 
-### 📊 AI Pulse
+### <img src="https://api.iconify.design/lucide/bar-chart-3.svg?color=%233fb950" width="20" height="20" /> AI Pulse
 Native **Android app and home-screen widget** that tracks your AI coding tool usage. No ads, no tracking, no paid backend.
 
 ![Java](https://img.shields.io/badge/Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white) ![Android](https://img.shields.io/badge/Android-3ddc84?style=flat-square&logo=android&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
@@ -113,7 +111,7 @@ Native **Android app and home-screen widget** that tracks your AI coding tool us
 <tr>
 <td width="50%" valign="top">
 
-### 🏋️ 3B Fitness Club Website
+### <img src="https://api.iconify.design/lucide/dumbbell.svg?color=%233fb950" width="20" height="20" /> 3B Fitness Club Website
 Website for a real gym in Karaitivu, built to **turn visitors into walk-ins** and to run fast on budget phones over mobile data.
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
@@ -123,7 +121,7 @@ Website for a real gym in Karaitivu, built to **turn visitors into walk-ins** an
 </td>
 <td width="50%" valign="top">
 
-### 🗜️ QuickCompress
+### <img src="https://api.iconify.design/lucide/file-archive.svg?color=%233fb950" width="20" height="20" /> QuickCompress
 Full-stack **image compression web app**: upload, compress and download, with files cleaned up automatically.
 
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white)
@@ -135,7 +133,7 @@ Full-stack **image compression web app**: upload, compress and download, with fi
 <tr>
 <td width="50%" valign="top">
 
-### 📸 Malcolm Lismore Photography
+### <img src="https://api.iconify.design/lucide/camera.svg?color=%233fb950" width="20" height="20" /> Malcolm Lismore Photography
 Portfolio website for a fine art photographer, with **landscape, wildlife and wedding galleries**.
 
 ![PHP](https://img.shields.io/badge/PHP-777bb4?style=flat-square&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=f7df1e) ![CSS](https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white)
@@ -145,7 +143,7 @@ Portfolio website for a fine art photographer, with **landscape, wildlife and we
 </td>
 <td width="50%" valign="top">
 
-### ✨ Arnova
+### <img src="https://api.iconify.design/lucide/sparkles.svg?color=%233fb950" width="20" height="20" /> Arnova
 One-page **premium tech startup website** with a modern design, smooth animations and SEO set up.
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb)
@@ -163,7 +161,7 @@ One-page **premium tech startup website** with a modern design, smooth animation
 <br/>
 
 <!-- ===================== TECH STACK ===================== -->
-## 🛠️ Tech Stack
+## <img src="https://api.iconify.design/lucide/wrench.svg?color=%233fb950" width="22" height="22" /> Tech Stack
 
 <table>
 <tr><td><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=ts,js,py,java,cs,php,html,css" /></td></tr>
@@ -177,7 +175,7 @@ One-page **premium tech startup website** with a modern design, smooth animation
 <br/>
 
 <!-- ===================== STATS ===================== -->
-## 📈 GitHub Activity
+## <img src="https://api.iconify.design/lucide/activity.svg?color=%233fb950" width="22" height="22" /> GitHub Activity
 
 <div align="center">
 
@@ -193,7 +191,7 @@ One-page **premium tech startup website** with a modern design, smooth animation
 <!-- ===================== FOOTER ===================== -->
 <div align="center">
 
-### 🤝 Let's build something together
+### <img src="https://api.iconify.design/lucide/handshake.svg?color=%233fb950" width="22" height="22" /> Let's build something together
 
 Have a project, an idea or a job opening? I'd love to hear about it.
 
